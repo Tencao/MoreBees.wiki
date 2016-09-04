@@ -3,39 +3,86 @@ As of Current there are 19 species and 7 families (branches) as default (core), 
 
 
 
-## Core Bees
+# Core Bees
 
-### Branches
+## Branches
+### Rock
 #### Rock
-* Rock
-* Hardened
-* Obsidian
-* Lapis
+produces: rocky combs
 
-#### Earth
-* Dirt
-* Clay
-* Red Sand
+#### Hardened
+produces: rocky combs
 
-#### Crystal
-* Redstone
-* Emerald
-* Diamond
+#### Obsidian
+produces: rocky combs and obsidian
 
-#### Metal
-* Metalic
-* Iron
-* Gold
-* Copper
-* Tin
+#### Lapis
+produces: rocky combs and lapis
 
+### Earth
+#### Dirt
+produces: Dirty combs
+
+#### Clay
+produces: Dirty combs and clay
+
+#### Red Sand
+produces: Dirty combs, sand, red sand
+
+### Crystal
+#### Redstone
+produces: rocky combs and redstone
+
+#### Emerald
+produces: rocky combs and emerald fragments
+
+#### Diamond
+produces: rocky combs and diamond fragments
+
+### Metal
+#### Metallic
+produces: rocky combs and iron dust (slowly)
+
+#### Iron
+produces: rocky combs and iron dust 
+
+#### Gold
+produces: rocky combs and gold dust 
+
+#### Copper
+produces: rocky combs and copper dust 
+
+#### Tin
+produces: rocky combs and tin dust 
+
+### Apocalyptic
 #### Apocalyptic
-* Apocalyptic
+produces: simering combs, gunpowder, blaze powder and ghast tear
 
-#### Aquatic
-* Prismarine
+### Aquatic
+#### Prismarine
+produces: honey comb, primarine shards and crystals 
+
+### Wither
+#### Withering
+produces: Withering comb and has a possible specificity of wither skulls
 
 #### Wither
-* Withering
-* Wither
+produces: Withering comb and has a possible specificity of nether star fragments
 
+
+# Addon bees
+## Branches
+### Metal
+#### Lead
+produces: rocky combs and lead dust
+
+#### Silver
+produces: rocky combs and silver dust
+
+### Radioactive
+#### Radioactive
+produces: rocky combs and uranium ore (slowly)
+
+#### Uranic
+produces: rocky combs and crushed uranium ore 
