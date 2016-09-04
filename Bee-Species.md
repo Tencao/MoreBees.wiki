@@ -12,6 +12,8 @@ There is also several added [bee traits](https://github.com/Lach01298/MoreBees/w
 #### Rock
 produces: rocky combs
 
+is the only bee found in hives (Rocky hives). There hives can be found in the overworld where there is large areas of exposed rock like what is found on extreme hills. There hives spawn with iron and coal ore around them even if it is higher than the maximum level iron normal spawns at.
+
 #### Hardened
 produces: rocky combs
 
