@@ -1,5 +1,5 @@
 
-As of Current there are 19 species and 7 families (branches) as default (core), but if other mods are added that add certain resources like lead then more species are available (addon). In total there are 4 addon bees and 1 branch.
+As of Current there are 19 species and 7 families (branches) as default (core), but if other mods are added that add certain resources like lead then more species are available (addon). In total there are 4 addon bees and 1 branch. there is also several
 
 
 
