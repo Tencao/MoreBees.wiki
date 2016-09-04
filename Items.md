@@ -1,4 +1,3 @@
-# Items
 
 more bees adds some items that are produced by bees:
 * Diamond fragments used to create diamonds
