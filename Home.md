@@ -4,6 +4,7 @@ More bees is an addon mod to minecraft forestry that adds several things related
 
 ## Categories 
 
-* Bee Species
-* Frames
-* Tweaks to forestry
+* [Bee Species](https://github.com/Lach01298/MoreBees/wiki/Bee-Species)
+* [Frames](https://github.com/Lach01298/MoreBees/wiki/Frames)
+* [Items](https://github.com/Lach01298/MoreBees/wiki/Items)
+* [Tweaks](https://github.com/Lach01298/MoreBees/wiki/Tweaks)
