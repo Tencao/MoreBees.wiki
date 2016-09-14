@@ -9,7 +9,7 @@ combs added:
 * Rocky Comb when centrifuged gives bees wax and types of stone
 * Dirty Comb when centrifuged gives bees wax and dirt
 * Withering Comb  when centrifuged gives refractory wax, bones and coal
-
+* Slimey Comb  when centrifuged gives bees wax and slimeball
 
 ## Other items
 
