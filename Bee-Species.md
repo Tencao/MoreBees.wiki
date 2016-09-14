@@ -1,5 +1,5 @@
 
-As of Current there are 19 species and 7 families (branches) as default (core), but if other mods are added that add certain resources like lead then more species are available (addon). In total there are 4 addon bees and 1 branch. 
+As of Current there are 21 species and 8 families (branches) as default (core), but if other mods are added that add certain resources like lead then more species are available (addon). In total there are 12 addon bees and 1 branch. 
 
 There is also several added [bee traits](https://github.com/Lach01298/MoreBees/wiki/Bee-Traits)
 
@@ -67,6 +67,10 @@ produces: simering combs, gunpowder, blaze powder and ghast tear
 #### Prismarine
 produces: honey comb, primarine shards and crystals 
 
+### Slimey
+#### Slimey
+produces: Slimey comb 
+
 ### Wither
 #### Withering
 produces: Withering comb and has a possible specificity of wither skulls
@@ -77,12 +81,32 @@ produces: Withering comb and has a possible specificity of nether star fragments
 
 # Addon bees
 ## Branches
+### Crystal
+#### Ruby
+produces: rocky combs and ruby
+
+#### Sapphire
+produces: rocky combs and sapphire
+
 ### Metal
+#### Aluminium
+produces: rocky combs and Aluminium dust
+
 #### Lead
 produces: rocky combs and lead dust
 
 #### Silver
 produces: rocky combs and silver dust
+
+### Slimey
+#### Blue Slimey
+produces: Slimey comb and blue slime ball 
+
+#### Purple Slimey
+produces: Slimey comb and purple slime ball 
+
+#### Magma Slimey
+produces: Slimey comb and blue magma slime ball (not magma cream)
 
 ### Radioactive
 #### Radioactive
