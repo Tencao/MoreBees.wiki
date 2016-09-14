@@ -8,7 +8,9 @@ More bees adds various new trait to bees:
 * Water: lily pad 
 * TNT: tnt
 * Uranium: uranium ore
+* Slime: slime block 
 
 ##Effects
 * Wither: gives mobs and players in the bees territory the wither effect
 * Radiation: gives mobs and players in the bees territory Hunger effect
+* Slime: gives mobs and players in the bees territory Jump boost effect
