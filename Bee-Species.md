@@ -16,104 +16,187 @@ is the only bee found in hives (Rocky hives). There hives can be found in the ov
 
 #### Hardened
 produces: rocky combs
+created from: Rocky and Cultivated
 
 #### Obsidian
 produces: rocky combs and obsidian
+created from: Hardened and Steadfast
 
 #### Lapis
 produces: rocky combs and lapis
+created from: Obsidian and Imperial
 
 ### Earth
-#### Dirt
+#### Dirty
 produces: Dirty combs
+created from: Rocky and any default forestry hive bee
 
 #### Clay
 produces: Dirty combs and clay
+created from: Dirty and Marshy
 
-#### Red Sand
+#### Sandy
 produces: Dirty combs, sand, red sand
+created from: Dirty and Modest
 
 ### Crystal
 #### Redstone
-produces: rocky combs and redstone
+produces: Crystal combs and redstone
+created from:Obsidian and Steadfast
+
+#### Quartz
+produces: Crystal combs and quartz
+created from: Lapis and Sinister
 
 #### Emerald
-produces: rocky combs and emerald fragments
+produces: Crystal combs and emerald fragments
+created from: Redstone and Imperial
+
+They must have an Emerald block under their hive to produce  emerald fragments.
 
 #### Diamond
-produces: rocky combs and diamond fragments
+produces: Crystal combs and diamond fragments
+created from: Emerald and Lapis
+
+They must have a Diamond block under their hive to produce  Diamond fragments.
+
+#### Apatite
+produces: Crystal combs and Apatite
+created from: Lapis and Redstone
 
 ### Metal
 #### Metallic
-produces: rocky combs and iron dust (slowly)
+produces: Metallic combs
+created from: Obsidian and Fiendish
 
 #### Iron
-produces: rocky combs and iron dust 
+produces: Metallic combs and iron dust 
+created from: Metallic and Industrious
 
 #### Gold
-produces: rocky combs and gold dust 
+produces: Metallic combs and gold dust 
+created from: Metallic and Imperial
 
 #### Copper
-produces: rocky combs and copper dust 
+produces: Metallic combs and copper dust 
+created from: Metallic and Industrious
 
 #### Tin
-produces: rocky combs and tin dust 
+produces: Metallic combs and tin dust 
+created from: Metallic and Industrious
 
 ### Apocalyptic
 #### Apocalyptic
-produces: simering combs, gunpowder, blaze powder and ghast tear
+produces: simmering combs, gunpowder, blaze powder and ghast tear
+created from: Demonic and Austere in a nether biome
+
+They must have TNT anything but the combs
 
 ### Aquatic
 #### Prismarine
 produces: honey comb, primarine shards and crystals 
+created from: Clay and marshy in a ocean biome
 
 ### Slimey
 #### Slimey
 produces: Slimey comb 
+created from:Rocky and Boggy
 
 ### Wither
 #### Withering
-produces: Withering comb and has a possible specificity of wither skulls
+produces: Withering comb and wither skulls
+created from: Apocalyptic and Demonic in a nether biome
+
+They must have a Wither Skull on top of their hive to produce wither skulls.
 
 #### Wither
-produces: Withering comb and has a possible specificity of nether star fragments
+produces: Withering comb and nether star fragments
+created from: Withering and Ender in a nether biome
+
+They must have a Wither Skull on top of their hive to produce nether star fragments.
+
 
 ### Tropical (Forestry branch)
 #### Stringy
 produces: String comb, Silky comb and string
+created from:Diligent and Tropical
 
 # Addon bees
 ## Branches
 ### Crystal
+
+#### Certus Quartz
+produces: Crystal combs and Certus Quartz Dust
+created from: Quartz and Industrious
+
 #### Ruby
-produces: rocky combs and ruby
+produces: Crystal combs and ruby
+created from: Redstone and Imperial
 
 #### Sapphire
-produces: rocky combs and sapphire
+produces: Crystal combs and sapphire
+created from: Redstone and Imperial
+
+#### Sulfur
+produces: Crystal combs and Sulfur dust
+created from: Redstone and Feindish
 
 ### Metal
 #### Aluminium
-produces: rocky combs and Aluminium dust
+produces: Metallic combs and Aluminium dust
+created from: Metallic and Industrious
 
 #### Lead
-produces: rocky combs and lead dust
+produces: Metallic combs and lead dust
+created from: Metallic and Obsidian
 
 #### Silver
-produces: rocky combs and silver dust
+produces: Metallic combs and silver dust
+created from: Golden and Tin
+
+#### Cobalt
+produces: Metallic combs and Cobalt nuggets
+created from: Tin and Demonic
+
+#### Ardite
+produces: Metallic combs and Ardite nuggets
+created from: Copper and Demonic
+
+#### Osmium
+produces: Metallic combs and Osmium Dust
+created from: Copper and Industrious
 
 ### Slimey
 #### Blue Slimey
 produces: Slimey comb and blue slime ball 
+created from: Slimey and Prismarine
 
 #### Purple Slimey
 produces: Slimey comb and purple slime ball 
+created from: Blue Slimey and Redstone
 
 #### Magma Slimey
 produces: Slimey comb and blue magma slime ball (not magma cream)
+created from: Slimey and Fiendish
 
 ### Radioactive
 #### Radioactive
-produces: rocky combs and uranium ore (slowly)
+produces: Simmering combs and uranium ore
+created from:Lead and Austere
+
+#### Resonating
+produces: Simmering combs and Resonating ore
+created from: Radioactive and Redstone
+
+#### Yellorite
+produces: Simmering combs and Yellorite ore
+created from: Radioactive and Redstone
 
 #### Uranic
-produces: rocky combs and crushed uranium ore 
+produces: Simmering combs and crushed uranium ore 
+created from: Radioactive and Apocalyptic in a nether biome
+
+### Ender
+#### Draconic
+produces: Mysterious combs and Draconium dust 
+created from: Austere and Ender in a nether biome
