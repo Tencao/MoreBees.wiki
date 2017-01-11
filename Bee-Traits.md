@@ -7,7 +7,7 @@ More bees adds various new trait to bees:
 * Diamond: diamond ore
 * Water: lily pad 
 * TNT: tnt
-* Uranium: uranium ore
+* Uranium: uranium ore, resonating ore and yellorite
 * Slime: slime block 
 
 ##Effects
