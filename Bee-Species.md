@@ -61,14 +61,14 @@ produces: Crystal combs and emerald fragments
 
 created from: Redstone and Imperial
 
-They must have an Emerald block under their hive to produce  emerald fragments.
+They must have an Emerald block or Emerald ore under their hive to produce  emerald fragments.
 
 #### Diamond
 produces: Crystal combs and diamond fragments
 
 created from: Emerald and Lapis
 
-They must have a Diamond block under their hive to produce  Diamond fragments.
+They must have a Diamond block or Diamond ore under their hive to produce  Diamond fragments.
 
 #### Apatite
 produces: Crystal combs and Apatite
