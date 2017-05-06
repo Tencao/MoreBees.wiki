@@ -107,7 +107,7 @@ produces: simmering combs, gunpowder, blaze powder and ghast tear
 
 created from: Demonic and Austere in a nether biome
 
-They must have TNT anything but the combs
+They must have TNT under the hive to produce gunpowder, blaze powder and ghast tears  
 
 ### Aquatic
 #### Prismarine
