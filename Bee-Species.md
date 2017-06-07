@@ -198,6 +198,21 @@ produces: Metallic combs and Osmium Dust
 
 created from: Copper and Industrious
 
+#### Nickel
+produces: Metallic combs and Nickel dust
+
+created from: Iron and Industrious 
+
+#### Platinum
+produces: Metallic combs and Platinum dust
+
+created from: Golden and Imperial 
+
+#### Iridium
+produces: Metallic combs and Iridium dust
+
+created from: Golden and Apocalyptic  
+
 ### Slimey
 #### Blue Slimey
 produces: Slimey comb and blue slime ball 
