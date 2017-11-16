@@ -22,7 +22,7 @@ This disorientates the bees and slowly mutates them causeing lower production an
 Stats:
 * Production x 0.9
 * Genetic decay x 1.5
-* Mutation rate x 0.5
+* Mutation rate x 3.0
 * Durability 240
 
 ### Super Cooled frame
